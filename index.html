@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEA Propiedades - Inmobiliaria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+    <img src="images/logo-gea.png" alt="GEA Propiedades - Inmobiliaria">
+</div>
+            
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#" class="active">Inicio</a></li>
+                    <li><a href="#properties">Propiedades</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#" class="btn btn-outline">Ingresar</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Encontrá tu propiedad en Tierra del Fuego</h2>
+            <p>En GEA Propiedades te ayudamos a encontrar el hogar perfecto en Ushuaia y Río Grande</p>
+            
+            <div class="search-box">
+                <form class="search-form">
+                    <div class="form-group">
+                        <label for="operation">Operación</label>
+                        <select id="operation">
+                            <option value="">Comprar</option>
+                            <option value="">Alquilar</option>
+                            <option value="">Vender</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="type">Tipo de propiedad</label>
+                        <select id="type">
+                            <option value="">Casa</option>
+                            <option value="">Departamento</option>
+                            <option value="">PH</option>
+                            <option value="">Terreno</option>
+                            <option value="">Local</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="location">Ubicación</label>
+                        <select id="location">
+                            <option value="">Río Grande</option>
+                            <option value="">Ushuaia</option>
+                            <option value="">Tolhuin</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group search-btn">
+                        <button type="submit" class="btn">Buscar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties">
+        <div class="container">
+            <div class="section-title">
+                <h2>Propiedades Destacadas</h2>
+                <p>Descubrí nuestra selección de propiedades exclusivas en Tierra del Fuego</p>
+            </div>
+            
+            <div class="property-filters">
+                <button class="filter-btn active">Todos</button>
+                <button class="filter-btn">Venta</button>
+                <button class="filter-btn">Alquiler</button>
+                <button class="filter-btn">Casas</button>
+                <button class="filter-btn">Departamentos</button>
+            </div>
+            
+            <div class="properties-grid">
+                <!-- Property 1 - Río Grande -->
+                <div class="property-card">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Casa moderna en Río Grande">
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">USD 250.000</div>
+                        <h3 class="property-title">Casa moderna en Río Grande</h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Río Grande, Tierra del Fuego
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>3 dorm.</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bath"></i>
+                                <span>2 baños</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>150 m²</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 2 - Ushuaia -->
+                <div class="property-card">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Departamento en Ushuaia">
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">USD 180.000</div>
+                        <h3 class="property-title">Departamento en Ushuaia</h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Ushuaia, Tierra del Fuego
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>2 dorm.</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bath"></i>
+                                <span>1 baño</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>65 m²</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 3 - Río Grande -->
+                <div class="property-card">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Casa con jardín en Río Grande">
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">$ 85.000/mes</div>
+                        <h3 class="property-title">Casa con jardín en Río Grande</h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Río Grande, Tierra del Fuego
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>3 dorm.</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bath"></i>
+                                <span>2 baños</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>120 m²</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <a href="#" class="btn">Ver todas las propiedades</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Servicios</h2>
+                <p>Ofrecemos soluciones integrales para todas tus necesidades inmobiliarias en Tierra del Fuego</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Compra y Venta</h3>
+                    <p>Te acompañamos en todo el proceso de compra o venta de tu propiedad con asesoramiento profesional.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Alquileres</h3>
+                    <p>Gestionamos el alquiler de tu propiedad o te ayudamos a encontrar el alquiler perfecto para vos.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Tasaciones</h3>
+                    <p>Realizamos tasaciones profesionales para que conozcas el valor real de tu propiedad en el mercado.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Asesoramiento Legal</h3>
+                    <p>Te brindamos asesoramiento legal especializado en todas las operaciones inmobiliarias.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Líderes en Tierra del Fuego</h2>
+                    <p>En GEA Propiedades nos especializamos en el mercado inmobiliario de Tierra del Fuego, con amplia experiencia en Río Grande y Ushuaia. Conocemos cada rincón de la provincia para ofrecerte las mejores oportunidades.</p>
+                    <p>Nos destacamos por nuestro compromiso, transparencia y dedicación en cada operación, asegurando la satisfacción de nuestros clientes en el fin del mundo.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">12+</div>
+                            <div class="stat-text">Años en TDF</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">850+</div>
+                            <div class="stat-text">Propiedades</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">99%</div>
+                            <div class="stat-text">Clientes satisfechos</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Equipo de GEA Propiedades">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Lo que dicen nuestros clientes</h2>
+                <p>Conocé las experiencias de quienes ya confiaron en nosotros en Tierra del Fuego</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>Excelente servicio! Me ayudaron a encontrar la casa perfecta en Río Grande. Conocen el mercado local como nadie y el proceso fue muy transparente.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Carlos Rodríguez">
+                        </div>
+                        <div class="author-info">
+                            <h4>Carlos Rodríguez</h4>
+                            <p>Compró una casa en Río Grande</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contactanos</h2>
+                <p>Estamos aquí para ayudarte con todas tus consultas en Tierra del Fuego</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Oficinas en Tierra del Fuego</h3>
+                    <p>Visitános en nuestras oficinas de Río Grande y Ushuaia para asesorarte personalmente.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Río Grande</h4>
+                                <p>Av. San Martín 1234, Río Grande</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Ushuaia</h4>
+                                <p>Av. Maipú 567, Ushuaia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>+54 2901 123-456</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@geapropiedadestdf.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" placeholder="Teléfono">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select>
+                                <option value="">Seleccionar ciudad</option>
+                                <option value="rio-grande">Río Grande</option>
+                                <option value="ushuaia">Ushuaia</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea placeholder="Mensaje" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>GEA Propiedades</h3>
+                    <p>Tu socio confiable en el mercado inmobiliario de Tierra del Fuego. Especialistas en Río Grande y Ushuaia.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Enlaces rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#properties">Propiedades</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Compra y Venta</a></li>
+                        <li><a href="#">Alquileres</a></li>
+                        <li><a href="#">Tasaciones</a></li>
+                        <li><a href="#">Asesoramiento Legal</a></li>
+                        <li><a href="#">Administración</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Av. San Martín 1234, Río Grande</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Maipú 567, Ushuaia</li>
+                        <li><i class="fas fa-phone"></i> +54 2901 123-456</li>
+                        <li><i class="fas fa-envelope"></i> info@geapropiedadestdf.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 GEA Propiedades Tierra del Fuego. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
